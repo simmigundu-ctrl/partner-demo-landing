@@ -98,6 +98,21 @@ footer a { color: var(--accent); text-decoration: none; }
   .lede { font-size: 17px; }
   .boat.book { margin-top: 56px; }
 }
+
+/* Before / after comparison */
+.compare { margin: 0 0 96px; }
+.compare h2 { text-align: center; margin: 0 0 8px; font-family: "Archivo", "Arial Black", Impact, sans-serif; font-stretch: 125%; font-weight: 600; text-transform: uppercase; font-size: clamp(22px, 2.6vw, 30px); line-height: 1.1; letter-spacing: 0.01em; }
+.compare-sub { text-align: center; color: var(--muted); margin: 0 0 32px; font-size: 17px; }
+.compare-grid { display: grid; grid-template-columns: 1fr; gap: 20px; }
+@media (min-width: 719px) { .compare-grid { grid-template-columns: 1fr 1fr; } }
+.compare-col { background: var(--hull); border: 1px solid var(--hull-edge); border-radius: 14px; padding: 24px; box-shadow: 0 18px 30px rgba(0,0,0,.3); }
+.compare-col.after { border-color: var(--accent); }
+.compare-col h3 { margin: 0 0 14px; font-size: 18px; }
+.compare-col ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; }
+.compare-col li { position: relative; padding-left: 26px; color: var(--muted); font-size: 15px; }
+.compare-col li::before { position: absolute; left: 0; top: 0; font-weight: 700; }
+.compare-col.before li::before { content: "\2715"; color: #f87171; }
+.compare-col.after li::before { content: "\2713"; color: #22c55e; }
 </style>
 </head>
 <body>
@@ -112,6 +127,33 @@ footer a { color: var(--accent); text-decoration: none; }
   <a class="cta" href="#book">Book a demo</a>
 
   <div class="photo"><img src="https://simmigundu-ctrl.github.io/partner-demo-landing/smoked-fish-shelf.jpg" alt="Vacuum-sealed packs of smoked salmon and trout on a store shelf, under the fictional Cedar Smoke Co. label" width="1344" height="752"></div>
+
+    <section class="compare" aria-labelledby="compare-h">
+    <h2 id="compare-h">What manual tracking actually costs you</h2>
+    <p class="compare-sub">and what changes when you use Tracktile</p>
+    <div class="compare-grid">
+      <div class="compare-col before">
+        <h3>Manual tracking</h3>
+        <ul>
+          <li>Paper temperature logs get lost, smudged or filled in after the shift.</li>
+          <li>Pulling batch records for a buyer audit means hunting through spreadsheets and binders.</li>
+          <li>Recall questions take days to answer: which lots went to which customers.</li>
+          <li>Missed pre-op checks only show up when an inspector finds them.</li>
+          <li>Traceability depends on whoever remembers where the file is.</li>
+        </ul>
+      </div>
+      <div class="compare-col after">
+        <h3>With Tracktile</h3>
+        <ul>
+          <li>Temperature logs and pre-op checks are recorded on the floor, time-stamped, in one place.</li>
+          <li>Each batch carries its full story, from ingredient to shipment.</li>
+          <li>Trace any lot forward and back in minutes when a recall question comes in.</li>
+          <li>Checks are prompted before work starts, so gaps show up while there's still time to fix them.</li>
+          <li>Buyer and auditor requests are answered from the same records your team already keeps.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
 
   <div class="dock">
     <article class="boat">
