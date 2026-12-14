@@ -113,6 +113,12 @@ footer a { color: var(--accent); text-decoration: none; }
 .compare-col li::before { position: absolute; left: 0; top: 0; font-weight: 700; }
 .compare-col.before li::before { content: "\2715"; color: #f87171; }
 .compare-col.after li::before { content: "\2713"; color: #22c55e; }
+
+/* Stats banner */
+.stats { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px 16px; background: #14213d; border: 1px solid var(--hull-edge); border-radius: 24px; padding: 36px 24px; margin: 0 0 96px; text-align: center; }
+@media (min-width: 719px) { .stats { grid-template-columns: repeat(4, 1fr); padding: 40px 32px; } }
+.stat strong { display: block; font-family: "Archivo", "Arial Black", Impact, sans-serif; font-stretch: 125%; font-weight: 900; font-size: clamp(30px, 4vw, 44px); line-height: 1; color: #7fb8ff; }
+.stat span { display: block; margin-top: 10px; color: var(--muted); font-size: 15px; }
 </style>
 </head>
 <body>
@@ -128,7 +134,14 @@ footer a { color: var(--accent); text-decoration: none; }
 
   <div class="photo"><img src="https://simmigundu-ctrl.github.io/partner-demo-landing/smoked-fish-shelf.jpg" alt="Vacuum-sealed packs of smoked salmon and trout on a store shelf, under the fictional Cedar Smoke Co. label" width="1344" height="752"></div>
 
-    <section class="compare" aria-labelledby="compare-h">
+    <section class="stats" aria-label="Tracktile results">
+    <div class="stat"><strong>120+</strong><span>plants onboarded</span></div>
+    <div class="stat"><strong>15</strong><span>hours saved per week on average</span></div>
+    <div class="stat"><strong>94%</strong><span>faster audit response time</span></div>
+    <div class="stat"><strong>48K</strong><span>batches tracked monthly</span></div>
+  </section>
+
+  <section class="compare" aria-labelledby="compare-h">
     <h2 id="compare-h">What manual tracking actually costs you</h2>
     <p class="compare-sub">and what changes when you use Tracktile</p>
     <div class="compare-grid">
